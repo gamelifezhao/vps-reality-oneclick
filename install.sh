@@ -610,15 +610,32 @@ rules:
   - DOMAIN-SUFFIX,chatgpt.com,🤖 AI 服务
   - DOMAIN-SUFFIX,oaistatic.com,🤖 AI 服务
   - DOMAIN-SUFFIX,oaiusercontent.com,🤖 AI 服务
+  - DOMAIN-SUFFIX,sora.com,🤖 AI 服务
   - DOMAIN-SUFFIX,anthropic.com,🤖 AI 服务
   - DOMAIN-SUFFIX,claude.ai,🤖 AI 服务
   - DOMAIN-SUFFIX,claude.com,🤖 AI 服务
-  - DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务
+  - DOMAIN-SUFFIX,claudeusercontent.com,🤖 AI 服务
+  - DOMAIN-SUFFIX,antigravity.google,🤖 AI 服务
+  - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,🤖 AI 服务
+  - DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com,🤖 AI 服务
+  - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,🤖 AI 服务
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI 服务
+  - DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,🤖 AI 服务
+  - DOMAIN-SUFFIX,gemini.google.com,🤖 AI 服务
   - DOMAIN-SUFFIX,aistudio.google.com,🤖 AI 服务
+  - DOMAIN-SUFFIX,makersuite.google.com,🤖 AI 服务
+  - DOMAIN-SUFFIX,notebooklm.google.com,🤖 AI 服务
+  - DOMAIN-SUFFIX,deepmind.com,🤖 AI 服务
+  - DOMAIN-SUFFIX,deepmind.google,🤖 AI 服务
+  - DOMAIN-SUFFIX,jules.google.com,🤖 AI 服务
   - DOMAIN-SUFFIX,cursor.sh,🤖 AI 服务
   - DOMAIN-SUFFIX,cursor.com,🤖 AI 服务
+  - DOMAIN-SUFFIX,copilot.github.com,🤖 AI 服务
+  - DOMAIN-SUFFIX,githubcopilot.com,🤖 AI 服务
   - DOMAIN-SUFFIX,perplexity.ai,🤖 AI 服务
+  - DOMAIN-SUFFIX,x.ai,🤖 AI 服务
+  - DOMAIN-SUFFIX,grok.com,🤖 AI 服务
+  - DOMAIN-SUFFIX,poe.com,🤖 AI 服务
   - DOMAIN-SUFFIX,github.com,🚀 节点选择
   - DOMAIN-SUFFIX,githubusercontent.com,🚀 节点选择
   - DOMAIN-SUFFIX,google.com,🚀 节点选择
@@ -629,17 +646,40 @@ rules:
   - DOMAIN-SUFFIX,x.com,🚀 节点选择
   - DOMAIN-SUFFIX,twitter.com,🚀 节点选择
 
-  # Domestic websites & CN IPs direct
+  # Domestic websites, CDN telemetry & CN IPs direct
   - DOMAIN-SUFFIX,cn,DIRECT
   - DOMAIN-SUFFIX,baidu.com,DIRECT
+  - DOMAIN-SUFFIX,bdstatic.com,DIRECT
   - DOMAIN-SUFFIX,qq.com,DIRECT
+  - DOMAIN-SUFFIX,gtimg.com,DIRECT
   - DOMAIN-SUFFIX,weixin.qq.com,DIRECT
   - DOMAIN-SUFFIX,taobao.com,DIRECT
   - DOMAIN-SUFFIX,tmall.com,DIRECT
+  - DOMAIN-SUFFIX,alicdn.com,DIRECT
+  - DOMAIN-SUFFIX,aliyuncs.com,DIRECT
   - DOMAIN-SUFFIX,jd.com,DIRECT
   - DOMAIN-SUFFIX,bilibili.com,DIRECT
+  - DOMAIN-SUFFIX,hdslb.com,DIRECT
+  - DOMAIN-SUFFIX,biliapi.net,DIRECT
   - DOMAIN-SUFFIX,zhihu.com,DIRECT
   - DOMAIN-SUFFIX,douyin.com,DIRECT
+  - DOMAIN-SUFFIX,douyincdn.com,DIRECT
+  - DOMAIN-SUFFIX,douyinpic.com,DIRECT
+  - DOMAIN-SUFFIX,douyinvod.com,DIRECT
+  - DOMAIN-SUFFIX,zijieapi.com,DIRECT
+  - DOMAIN-SUFFIX,bytegecko.com,DIRECT
+  - DOMAIN-SUFFIX,bytedance.com,DIRECT
+  - DOMAIN-SUFFIX,byteimg.com,DIRECT
+  - DOMAIN-SUFFIX,bytescm.com,DIRECT
+  - DOMAIN-SUFFIX,amemv.com,DIRECT
+  - DOMAIN-SUFFIX,snssdk.com,DIRECT
+  - DOMAIN-SUFFIX,pstatp.com,DIRECT
+  - DOMAIN-SUFFIX,toutiao.com,DIRECT
+  - DOMAIN-SUFFIX,weibo.com,DIRECT
+  - DOMAIN-SUFFIX,sinaimg.cn,DIRECT
+  - DOMAIN-SUFFIX,xiaohongshu.com,DIRECT
+  - DOMAIN-SUFFIX,xhscdn.com,DIRECT
+  - DOMAIN-SUFFIX,wps.com,DIRECT
   - DOMAIN-SUFFIX,163.com,DIRECT
   - DOMAIN-SUFFIX,126.com,DIRECT
   - DOMAIN-SUFFIX,alipay.com,DIRECT
